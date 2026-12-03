@@ -1,0 +1,13 @@
+{
+  "name": "ha-hojokin",
+  "description": "High Adoption 補助金業務のスタッフ用プラグイン（試験中）",
+  "owner": { "name": "High Adoption" },
+  "plugins": [
+    {
+      "name": "ha-shiken",
+      "description": "プラグインの更新の届き方を確かめる試験用。業務には使わない。",
+      "version": "1.0.0",
+      "source": "./plugins/ha-shiken"
+    }
+  ]
+}

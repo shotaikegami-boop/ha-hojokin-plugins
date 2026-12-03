@@ -1,0 +1,6 @@
+{
+  "name": "ha-shiken",
+  "description": "プラグインの更新の届き方を確かめる試験用。業務には使わない。",
+  "version": "1.0.0",
+  "author": { "name": "High Adoption" }
+}
